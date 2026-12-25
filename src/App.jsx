@@ -31,7 +31,7 @@ export default function App() {
   return (
     <>
       {onNotch && <NotchBar />}
-      <Header />
+      <Header notch={onNotch} />
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />

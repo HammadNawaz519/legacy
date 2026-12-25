@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import usePageMeta from '../lib/usePageMeta.js';
 import Reveal from '../components/Reveal.jsx';
-import PillArt from '../components/PillArt.jsx';
+import SpecArt from '../components/SpecArt.jsx';
 import { SITE, NOTCH } from '../config.js';
 
 const PRINCIPLES = [
@@ -41,10 +41,7 @@ export default function Home() {
             </div>
             <div className="hero-art">
               <Reveal delay={200}>
-                <figure>
-                  <PillArt />
-                  <figcaption><span>{NOTCH.fullName} — pinned to the top edge</span><span className="acc">fig. 01</span></figcaption>
-                </figure>
+                <SpecArt />
               </Reveal>
             </div>
           </div>
@@ -65,28 +62,18 @@ export default function Home() {
                 <p className="lead" style={{ fontSize: 16 }}>{NOTCH.oneLine}</p>
               </Reveal>
               <Reveal delay={180} style={{ display: 'grid', gap: 12, marginTop: 28 }}>
-                <Link className="btn btn-primary" to="/notch">Explore {NOTCH.name} <span className="arw">↗</span></Link>
+                <a className="btn btn-primary" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.name} <span className="arw">↗</span></a>
+                <Link className="btn btn-ghost" to="/notch">Learn more <span className="arw">→</span></Link>
               </Reveal>
-              <Reveal delay={220}><p className="fine">The live, working version of this pill sits pinned to the top of the {NOTCH.name} page — hover it.</p></Reveal>
+              <Reveal delay={220}><p className="fine">A working, interactive version of the pill is pinned to the top-left of the {NOTCH.name} page.</p></Reveal>
             </div>
             <div className="feat-visual">
               <Reveal delay={120}>
-                <div className="stage" role="img" aria-label={`Illustration of ${NOTCH.fullName} pinned to the top edge of a page`}>
-                  <div className="stage-edge">
-                    <div className="stage-pill">
-                      14:32
-                      <span className="bars" aria-hidden="true"><i style={{ height: 6 }} /><i style={{ height: 11 }} /><i style={{ height: 8 }} /><i style={{ height: 12 }} /><i style={{ height: 5 }} /></span>
-                    </div>
-                  </div>
-                  <div className="stage-body">
-                    <div className="stage-block tall" style={{ gridColumn: '1 / span 5' }} />
-                    <div className="stage-block wide" style={{ gridColumn: '7 / span 6' }} />
-                    <div className="stage-block wide" style={{ gridColumn: '1 / span 4' }} />
-                    <div className="stage-block tall" style={{ gridColumn: '6 / span 3', height: 90 }} />
-                    <div className="stage-block wide" style={{ gridColumn: '9 / span 4', height: 44 }} />
-                  </div>
+                <div style={{ border: '1px solid var(--line-2)', borderRadius: 12, background: 'var(--bg-2)', padding: 40, minHeight: 320, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <p style={{ fontFamily: 'var(--mono)', fontSize: 13, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink-2)', textAlign: 'center', margin: 0 }}>
+                    Live on <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'none', borderBottom: '1.5px solid var(--accent)' }}>thenotchbar.vercel.app</a>
+                  </p>
                 </div>
-                <p className="stage-cap"><span>{NOTCH.fullName} — pinned to the top edge</span><span className="acc">fig. 02</span></p>
               </Reveal>
             </div>
           </div>
@@ -142,11 +129,13 @@ export default function Home() {
               </Reveal>
             </div>
             <div className="people-visual">
-              <Reveal delay={100} className="founder-block">
-                <div className="fn">{SITE.founder.name}</div>
-                <div className="fr">{SITE.founder.role}</div>
-                <p className="fine" style={{ margin: 0 }}>{SITE.founder.bio}</p>
-              </Reveal>
+              {SITE.founders.map((f, i) => (
+                <Reveal key={f.name} delay={100 + i * 60} className="founder-block" style={{ marginBottom: i === 0 ? 20 : 0 }}>
+                  <div className="fn">{f.name}</div>
+                  <div className="fr">{f.role}</div>
+                  <p className="fine" style={{ margin: 0 }}>{f.bio}</p>
+                </Reveal>
+              ))}
             </div>
           </div>
         </div>

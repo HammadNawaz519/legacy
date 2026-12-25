@@ -10,11 +10,18 @@ export const SITE = {
   base: 'Lahore, Pakistan',            // [CONFIRM: real base location]
   email: 'hello@legacy.website',      // [CONFIRM: real contact email]
   year: 2026,
-  founder: {
-    name: 'Hammad Nawaz',             // [CONFIRM: approved public founder detail]
-    role: 'Founder · Product & Engineering',
-    bio: 'Hammad designs and builds Legacy’s products across the whole stack — interface, system and code. He started with one question: what if the space you waste most on a computer became the most useful place on it?',
-  },
+  founders: [
+    {
+      name: 'Hammad Nawaz',
+      role: 'Co-founder · Product & Engineering',
+      bio: 'Hammad builds Legacy’s software across the whole stack — system, interface and code. He started with one question: what if the space you waste most on a computer became the most useful place on it?',
+    },
+    {
+      name: 'Bilal',                 // [CONFIRM: full public name]
+      role: 'Co-founder · Design & Craft',
+      bio: 'Bilal owns the standard: the grid, the type, the motion and the details. Every release has to meet it, and usually does.',
+    },
+  ],
   social: {
     github: '',                        // [CONFIRM] fill in to show in footer
     docs: '',
@@ -29,7 +36,7 @@ export const NOTCH = {
   status: 'Available',
   platform: 'Windows 10 (2004 or later) / 11',
   price: 'Free',
-  downloadUrl: '#',                   // [CONFIRM: point at the real release / download URL]
+  downloadUrl: 'https://thenotchbar.vercel.app',   // live Notch Bar site
   oneLine:
     'A black pill pinned to the top of your screen that becomes your music player, your timer, your to-do list and your phone — one hover away.',
   facts: [

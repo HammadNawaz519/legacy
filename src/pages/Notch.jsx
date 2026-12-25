@@ -47,11 +47,11 @@ export default function Notch() {
                 <p className="lead" style={{ marginInline: 'auto' }}>{NOTCH.oneLine}</p>
               </Reveal>
               <Reveal delay={180} className="phero-ctas">
-                <a className="btn btn-primary" href={NOTCH.downloadUrl}>Download for Windows <span className="arw">↓</span></a>
+                <a className="btn btn-primary" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.fullName} <span className="arw">↗</span></a>
                 <a className="btn btn-ghost" href="#how">How it works <span className="arw">↓</span></a>
               </Reveal>
               <Reveal delay={240}>
-                <p className="hint"><b>▲</b> Hover the pill above — it is live. A working UI of {NOTCH.fullName}, running in your browser.</p>
+                <p className="hint"><b>◄</b> Hover the pill in the top-left corner — it is live. A working UI of {NOTCH.fullName}, running in your browser.</p>
               </Reveal>
             </div>
           </div>
@@ -105,11 +105,11 @@ export default function Notch() {
               <div>
                 <h2>Get {NOTCH.fullName}. It’s free.</h2>
                 <p>{NOTCH.platform}. No account, no telemetry, no tracking.</p>
-                <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                  <a className="btn btn-accent" href={NOTCH.downloadUrl}>Download for Windows <span className="arw">↓</span></a>
+                <div style={{ display: ‘flex’, gap: 12, flexWrap: ‘wrap’ }}>
+                  <a className="btn btn-accent" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.fullName} <span className="arw">↗</span></a>
                   <Link className="btn btn-ghost" to="/contact">Questions? Write to us</Link>
                 </div>
-                <p className="note">Your antivirus may ask twice — the installer isn’t code-signed yet. That’s on us, not a virus.</p>
+                <p className="note">The live app is hosted at <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer" style={{ color: ‘var(--accent)’, textDecoration: ‘none’, borderBottom: ‘1.5px solid var(--accent)’ }}>thenotchbar.vercel.app</a></p>
               </div>
               <div>
                 <div className="facts">
@@ -149,7 +149,7 @@ export default function Notch() {
             <h2 className="h2">The top of your screen, working for you.</h2>
           </Reveal>
           <Reveal delay={100} style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 32 }}>
-            <a className="btn btn-accent btn-lg" href={NOTCH.downloadUrl}>Download for Windows <span className="arw">↓</span></a>
+            <a className="btn btn-accent btn-lg" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.fullName} <span className="arw">↗</span></a>
             <Link className="btn btn-ghost" to="/">Back to {SITE.company}</Link>
           </Reveal>
         </div>

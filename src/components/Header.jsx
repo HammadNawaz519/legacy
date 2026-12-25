@@ -9,7 +9,7 @@ const LINKS = [
   { to: '/contact', label: 'Contact' },
 ];
 
-export default function Header() {
+export default function Header({ notch = false }) {
   const [solid, setSolid] = useState(false);
   const [menu, setMenu] = useState(false);
 
@@ -25,7 +25,7 @@ export default function Header() {
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className={`site-header ${solid ? 'solid' : ''}`}>
+      <header className={`site-header ${solid ? 'solid' : ''} ${notch ? 'with-notch' : ''}`}>
         <div className="container">
           <Link to="/" className="brand" aria-label="Legacy — home">
             <Glyph />

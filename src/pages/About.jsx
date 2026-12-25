@@ -39,7 +39,7 @@ export default function About() {
               <Reveal delay={60}>
                 <p>Legacy started as a question: what if the space you waste most on a computer — the edges of the screen, the corners of tools — became the most useful place on it?</p>
                 <p>We build products around that instinct. Notch Bar is the first: a pill pinned to the top edge of the screen, opening into your music, your time, your tasks and your phone. One hover, no ceremony.</p>
-                <p>The company is intentionally small. We would rather be close to the people who use our software than far from it with a bigger roster.</p>
+                <p>The company is intentionally small. We would rather be close to the people who use our software than far from them with a bigger roster. Hammad and Bilal run everything.</p>
               </Reveal>
             </div>
             <div className="story-aside">
@@ -83,14 +83,18 @@ export default function About() {
       <section className="founder-grid section-tight" aria-label="Founders">
         <div className="container">
           <Reveal as="div" className="sec-head" style={{ marginBottom: 40 }}>
-            <div className="label"><span className="tick">—</span> The founder</div>
-            <h2 className="h2">One person, whole stack.</h2>
+            <div className="label"><span className="tick">—</span> The founders</div>
+            <h2 className="h2">Two people, whole stack.</h2>
           </Reveal>
-          <Reveal delay={80} className="founder-block" style={{ maxWidth: 640 }}>
-            <div className="fn">{SITE.founder.name}</div>
-            <div className="fr">{SITE.founder.role}</div>
-            <p className="fine" style={{ margin: 0 }}>{SITE.founder.bio}</p>
-          </Reveal>
+          <div style={{ display: 'grid', gap: 20, maxWidth: 640 }}>
+            {SITE.founders.map((f, i) => (
+              <Reveal key={f.name} delay={80 + i * 60} className="founder-block">
+                <div className="fn">{f.name}</div>
+                <div className="fr">{f.role}</div>
+                <p className="fine" style={{ margin: 0 }}>{f.bio}</p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
