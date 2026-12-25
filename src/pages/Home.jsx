@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import usePageMeta from '../lib/usePageMeta.js';
 import Reveal from '../components/Reveal.jsx';
-import SpecArt from '../components/SpecArt.jsx';
 import { SITE, NOTCH } from '../config.js';
 
 const PRINCIPLES = [
@@ -23,7 +22,7 @@ export default function Home() {
         <div className="container">
           <div className="grid12">
             <div className="hero-copy">
-              <Reveal as="div" className="label"><span className="tick">—</span> {SITE.classification} <span className="mono-end">{SITE.base}</span></Reveal>
+              <Reveal as="div" className="label"><span className="tick">—</span> {SITE.classification} · {SITE.base}</Reveal>
               <Reveal delay={60}>
                 <h1 className="display">We build useful things for a digital world.</h1>
               </Reveal>
@@ -36,12 +35,6 @@ export default function Home() {
               </Reveal>
               <Reveal delay={240} className="hero-index">
                 <span>Design</span><span>·</span><span>Engineering</span><span>·</span><span className="acc">{NOTCH.name}</span>
-                <span className="scroll">Scroll to explore <span aria-hidden="true">↓</span></span>
-              </Reveal>
-            </div>
-            <div className="hero-art">
-              <Reveal delay={200}>
-                <SpecArt />
               </Reveal>
             </div>
           </div>

@@ -105,11 +105,11 @@ export default function Notch() {
               <div>
                 <h2>Get {NOTCH.fullName}. It’s free.</h2>
                 <p>{NOTCH.platform}. No account, no telemetry, no tracking.</p>
-                <div style={{ display: ‘flex’, gap: 12, flexWrap: ‘wrap’ }}>
+                <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
                   <a className="btn btn-accent" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.fullName} <span className="arw">↗</span></a>
                   <Link className="btn btn-ghost" to="/contact">Questions? Write to us</Link>
                 </div>
-                <p className="note">The live app is hosted at <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer" style={{ color: ‘var(--accent)’, textDecoration: ‘none’, borderBottom: ‘1.5px solid var(--accent)’ }}>thenotchbar.vercel.app</a></p>
+                <p className="note">The live app is hosted at <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'none', borderBottom: '1.5px solid var(--accent)' }}>thenotchbar.vercel.app</a></p>
               </div>
               <div>
                 <div className="facts">
