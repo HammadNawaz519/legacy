@@ -108,7 +108,7 @@ export default function About() {
                 <p>All of our attention is on {NOTCH.name} — shipping releases, hardening the phone link and keeping the pill fast on the screens that matter.</p>
               </Reveal>
               <Reveal delay={120}>
-                <Link className="tlink" to="/notch">Explore {NOTCH.name} <span aria-hidden="true">↗</span></Link>
+                <a className="tlink" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Explore {NOTCH.name} <span aria-hidden="true">↗</span></a>
               </Reveal>
             </div>
             <Reveal delay={160} as="div" className="focus-mark" aria-hidden="true">

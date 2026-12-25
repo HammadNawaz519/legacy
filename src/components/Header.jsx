@@ -4,12 +4,11 @@ import Glyph from './Glyph.jsx';
 import { NOTCH } from '../config.js';
 
 const LINKS = [
-  { to: '/notch', label: 'Notch' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ];
 
-export default function Header({ notch = false }) {
+export default function Header() {
   const [solid, setSolid] = useState(false);
   const [menu, setMenu] = useState(false);
 
@@ -25,13 +24,16 @@ export default function Header({ notch = false }) {
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className={`site-header ${solid ? 'solid' : ''} ${notch ? 'with-notch' : ''}`}>
+      <header className={`site-header ${solid ? 'solid' : ''}`}>
         <div className="container">
           <Link to="/" className="brand" aria-label="Legacy — home">
             <Glyph />
             <span>Legacy</span>
           </Link>
           <nav className="main-nav" aria-label="Primary">
+            <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">
+              {NOTCH.name}
+            </a>
             {LINKS.map(l => (
               <NavLink
                 key={l.to}
@@ -41,9 +43,6 @@ export default function Header({ notch = false }) {
                 {l.label}
               </NavLink>
             ))}
-            <a className="btn btn-primary header-cta" href="/notch#download">
-              Get {NOTCH.fullName} <span className="arw">↗</span>
-            </a>
           </nav>
           <button
             className="burger"
@@ -56,14 +55,14 @@ export default function Header({ notch = false }) {
         </div>
       </header>
       <div className={`mobile-panel ${menu ? 'open' : ''}`} id="mobilePanel">
+        <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer" onClick={() => setMenu(false)}>
+          {NOTCH.name}
+        </a>
         {LINKS.map(l => (
           <NavLink key={l.to} to={l.to} onClick={() => setMenu(false)}>
             {l.label}
           </NavLink>
         ))}
-        <a className="btn btn-primary" href="/notch#download" onClick={() => setMenu(false)}>
-          Get {NOTCH.fullName} <span className="arw">↗</span>
-        </a>
       </div>
     </>
   );

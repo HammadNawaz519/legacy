@@ -15,7 +15,7 @@ export default function NotFound() {
             <p className="lead" style={{ fontSize: 16 }}>The link may be old, or the address may have a typo. Everything else is where you expect it.</p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 28 }}>
               <Link className="btn btn-primary" to="/">Back home <span className="arw">→</span></Link>
-              <Link className="btn btn-ghost" to="/notch">Explore Notch</Link>
+              <a className="btn btn-ghost" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Explore {NOTCH.name} <span className="arw">↗</span></a>
             </div>
           </div>
         </div>

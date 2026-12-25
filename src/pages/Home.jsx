@@ -30,7 +30,7 @@ export default function Home() {
                 <p className="lead">Legacy is a small, independent company. We design and build our own software, ship it to real users, and keep improving it. {NOTCH.fullName} is our first product.</p>
               </Reveal>
               <Reveal delay={180} className="hero-ctas">
-                <Link className="btn btn-primary" to="/notch">Explore {NOTCH.name} <span className="arw">↗</span></Link>
+                <a className="btn btn-primary" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Explore {NOTCH.name} <span className="arw">↗</span></a>
                 <Link className="btn btn-ghost" to="/about">About us <span className="arw">→</span></Link>
               </Reveal>
               <Reveal delay={240} className="hero-index">
@@ -54,11 +54,9 @@ export default function Home() {
               <Reveal delay={120}>
                 <p className="lead" style={{ fontSize: 16 }}>{NOTCH.oneLine}</p>
               </Reveal>
-              <Reveal delay={180} style={{ display: 'grid', gap: 12, marginTop: 28 }}>
+              <Reveal delay={180} style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 28 }}>
                 <a className="btn btn-primary" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Open {NOTCH.name} <span className="arw">↗</span></a>
-                <Link className="btn btn-ghost" to="/notch">Learn more <span className="arw">→</span></Link>
               </Reveal>
-              <Reveal delay={220}><p className="fine">A working, interactive version of the pill is pinned to the top-left of the {NOTCH.name} page.</p></Reveal>
             </div>
             <div className="feat-visual">
               <Reveal delay={120}>
@@ -115,7 +113,7 @@ export default function Home() {
               <Reveal as="div" className="label" style={{ marginBottom: 20 }}><span className="tick">—</span> 04 / The people</Reveal>
               <Reveal delay={60}>
                 <h2 className="h2">Small on purpose.</h2>
-                <p className="lead" style={{ fontSize: 16, marginTop: 16 }}>Legacy is run by one builder — close enough to the user to hear them, small enough to move fast. When a second product lands, the team grows with it.</p>
+                <p className="lead" style={{ fontSize: 16, marginTop: 16 }}>Legacy is run by Hammad and Bilal — close enough to the user to hear them, small enough to move fast. When a second product lands, the team grows with it.</p>
               </Reveal>
               <Reveal delay={140} style={{ marginTop: 28 }}>
                 <Link className="tlink" to="/about">About the company <span aria-hidden="true">→</span></Link>
@@ -140,10 +138,10 @@ export default function Home() {
           <Reveal as="div" className="label" style={{ marginBottom: 20 }}><span className="tick">—</span> 05 / Next</Reveal>
           <Reveal delay={60}>
             <h2>See {NOTCH.name} in motion.</h2>
-            <p className="lead">On the {NOTCH.name} page, a working version of the pill is pinned to the top of your screen. Hover it — it opens.</p>
+            <p className="lead">Try {NOTCH.fullName} live at thenotchbar.vercel.app — a black pill pinned to the top of your screen, one hover away.</p>
           </Reveal>
           <Reveal delay={140} style={{ marginTop: 32 }}>
-            <Link className="btn btn-primary btn-lg" to="/notch">Explore {NOTCH.name} <span className="arw">↗</span></Link>
+            <a className="btn btn-primary btn-lg" href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">Explore {NOTCH.name} <span className="arw">↗</span></a>
           </Reveal>
         </div>
       </section>

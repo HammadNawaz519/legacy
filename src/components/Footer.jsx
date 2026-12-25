@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="foot-col">
             <h4>Explore</h4>
             <Link to="/">Home</Link>
-            <Link to="/notch">{NOTCH.name}</Link>
+            <a href={NOTCH.downloadUrl} target="_blank" rel="noopener noreferrer">{NOTCH.name}</a>
             <Link to="/about">About</Link>
             <Link to="/contact">Contact</Link>
           </div>

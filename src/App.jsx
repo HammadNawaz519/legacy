@@ -2,9 +2,7 @@ import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
-import NotchBar from './components/NotchBar.jsx';
 import Home from './pages/Home.jsx';
-import Notch from './pages/Notch.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
@@ -26,16 +24,12 @@ export default function App() {
     window.scrollTo(0, 0);
   }, [pathname, hash]);
 
-  const onNotch = pathname.startsWith('/notch');
-
   return (
     <>
-      {onNotch && <NotchBar />}
-      <Header notch={onNotch} />
+      <Header />
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/notch" element={<Notch />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
