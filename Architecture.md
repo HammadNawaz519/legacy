@@ -1,6 +1,6 @@
 # WEBSITE_ARCHITECTURE.md
 
-> **Complete information architecture, page layouts, wireframes, reusable templates, and design/build plan for the parent company website.**  
+> **Compl ete information architecture, page layouts, wireframes, reusable templates, and design/build plan for the parent company website.**  
 > Companion to `DESIGN.md` — Swiss Modernism 2.0.  
 > Version: 1.0 · Research baseline: 25 December 2026.
 
